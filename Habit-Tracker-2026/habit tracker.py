@@ -95,6 +95,7 @@ def menu():
         elif choice == "2":
             habit = input("Enter habit name: ")
             mark_habit(habit, 1)
+            save_data()  # auto-save after marking
         elif choice == "3":
             habit = input("Enter habit name: ")
             mark_habit(habit, 0)
