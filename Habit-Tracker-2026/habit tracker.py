@@ -115,4 +115,4 @@ def menu():
             print("⚠️ Invalid choice, please try again.")
 
 # Run the menu
-menu()
+menu() # Start the habit tracker application
